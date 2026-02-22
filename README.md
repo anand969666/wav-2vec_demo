@@ -40,3 +40,4 @@ However, some challenges remain. High computational requirements, large model si
 Overall, the Wav2Vec demo using Python successfully demonstrates how modern AI models can convert speech into text with high accuracy and minimal code complexity. It provides hands-on experience with transformer architectures, self-supervised learning, and real-world AI deployment. For students and developers, this project is an excellent introduction to speech processing and deep learning applications.
 
 In conclusion, implementing Wav2Vec in Python not only strengthens understanding of speech recognition technologies but also prepares learners for advanced AI development in natural language processing and voice-enabled systems.
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/1f3c05b8-52af-44d8-b182-2a33e854bf42" />
